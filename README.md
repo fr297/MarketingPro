@@ -16,16 +16,18 @@ A sleek, modern one-page landing page for a marketing company featuring a dark t
 ## 📁 Project Structure
 
 ```
-cursor/
+MarketingPro/
 ├── index.html      # Main HTML structure
 ├── styles.css      # Modern CSS styling
 ├── script.js       # JavaScript functionality
 └── README.md       # Documentation
+  └── img           # images
 ```
 
 ## 🎨 Design Features
 
 ### Color Scheme
+
 - **Primary**: Indigo (#6366f1)
 - **Secondary**: Purple (#8b5cf6)
 - **Accent**: Pink (#ec4899)
@@ -33,6 +35,7 @@ cursor/
 - **Cards**: Semi-transparent with blur effects
 
 ### Sections
+
 1. **Hero** - Eye-catching header with animated gradient orbs
 2. **Services** - 6 service cards with hover effects
 3. **About** - Company information with visual statistics
@@ -52,32 +55,37 @@ cursor/
 ### Customization
 
 #### Colors
+
 Edit the CSS variables in `styles.css`:
+
 ```css
 :root {
-    --primary: #6366f1;
-    --secondary: #8b5cf6;
-    --accent: #ec4899;
-    /* ... */
+  --primary: #6366f1;
+  --secondary: #8b5cf6;
+  --accent: #ec4899;
+  /* ... */
 }
 ```
 
 #### Content
+
 - Edit text content directly in `index.html`
 - Replace placeholder images with actual images
 - Update contact information and social media links
 
 #### Form Submission
+
 Update the form handler in `script.js`:
+
 ```javascript
 // Replace simulateAPICall with your actual API endpoint
 async function submitForm(data) {
-    const response = await fetch('YOUR_API_ENDPOINT', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data)
-    });
-    return response.json();
+  const response = await fetch("YOUR_API_ENDPOINT", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(data),
+  });
+  return response.json();
 }
 ```
 
@@ -118,20 +126,22 @@ async function submitForm(data) {
 ### Changing Animations
 
 Modify the Intersection Observer in `script.js`:
+
 ```javascript
 const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -50px 0px'
+  threshold: 0.1,
+  rootMargin: "0px 0px -50px 0px",
 };
 ```
 
 ### Modifying Colors
 
 All colors are defined as CSS variables in `:root`. Simply update the values:
+
 ```css
 :root {
-    --primary: #your-color;
-    --secondary: #your-color;
+  --primary: #your-color;
+  --secondary: #your-color;
 }
 ```
 
